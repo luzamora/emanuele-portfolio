@@ -1,4 +1,6 @@
 const meta = w => [w.technique + (w.support ? " sobre " + w.support : ""), w.year, w.size].filter(Boolean).join(" · ");
+// Cuadro "Próximamente" (última foto). "m" es el margen alrededor del cuadrado
+const soon = m => "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${400 + 2*m}" height="${400 + 2*m}" viewBox="${-m} ${-m} ${400 + 2*m} ${400 + 2*m}"><rect width="400" height="400" fill="#e4e2dc"/><text x="200" y="210" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="30" fill="#111">Próximamente</text></svg>`);
 const $ = s => document.querySelector(s);
 let mode = "technique", active = "Todo", list = WORKS, cur = -1;
 
@@ -40,14 +42,13 @@ $("#mail").textContent = SITE.email; $("#mail").href = "mailto:" + SITE.email;
 // Instagram se oculta hasta que pongas el enlace real en works.js
 if (SITE.instagram === "https://instagram.com/") $("#ig").hidden = true;
 else $("#ig").href = SITE.instagram;
-const mq = `<span>${SITE.news}</span><span>✦</span><span>${WIP ? "Web en proceso — working on it" : "Abierto a colaboraciones"}</span><span>✦</span>`;
-if ($("#marquee")) $("#marquee").innerHTML = mq.repeat(8);
+if ($("#marquee")) $("#marquee").textContent = SITE.news;
 
 const feat = $("#featured");
 if (WIP && feat) {
   feat.className = "carousel";
   feat.tabIndex = 0;
-  feat.innerHTML = WIP_IMGS.map(s => `<img src="${imgUrl(s)}" alt="Obra de ${SITE.name}">`).join("");
+  feat.innerHTML = WIP_IMGS.map(s => `<img src="${imgUrl(s)}" alt="Obra de ${SITE.name}">`).join("") + `<img src="${soon(0)}" alt="Próximamente">`;
   feat.insertAdjacentHTML("afterend", `<div class="arrows"><button class="ic" data-d="-1" aria-label="Anterior">←</button><button class="ic" data-d="1" aria-label="Siguiente">→</button></div>`);
   document.querySelectorAll(".arrows button").forEach(b =>
     b.onclick = () => feat.scrollBy({ left: b.dataset.d * feat.clientWidth * .8, behavior: "smooth" }));

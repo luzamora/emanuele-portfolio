@@ -132,3 +132,32 @@ footer .big{overflow-wrap:anywhere}
 .carousel img{height:clamp(180px,22vw,300px);width:auto;max-width:none;flex:none;scroll-snap-align:start}
 .arrows{display:flex;justify-content:flex-end;gap:24px;margin-top:14px}
 .arrows .ic{font-size:22px}
+
+/* ---- móvil ---- */
+@media(max-width:700px){
+.nav{display:flex;flex-wrap:wrap;justify-content:center;column-gap:24px;row-gap:4px;padding:14px 16px}
+.nav .logo{order:-1;width:100%;text-align:center;font-size:12px;letter-spacing:.2em;padding:4px 0}
+.nav nav a{display:inline-block;padding:8px 0}
+.nav.over.tone-light,.hero.tone-light,.hero.tone-light .hero-name p{color:#111}
+.hero{height:auto;min-height:0;padding-bottom:75vw}
+.hero>img{inset:auto 0 0 0;width:100%;height:75vw}
+.hero-in{height:auto;gap:20px;padding:116px 16px 24px}
+.hero-name h1{font-size:clamp(34px,11vw,56px)}
+.hero-cta{font-size:16px;border:1px solid currentColor;border-radius:99px;padding:12px 24px}
+.hero-cta:hover{transform:none}
+.split{padding:44px 16px;gap:20px}
+.split .side{justify-content:space-between;align-items:center}
+.side .ic{padding:10px 0}
+.about .lead{font-size:19px;line-height:1.4}
+.carousel{gap:12px;margin-right:-16px}
+.carousel img{height:68vw;max-width:80vw;object-fit:contain}
+.arrows{display:none}
+.wip-note{margin:0}
+footer{padding:48px 16px 32px;flex-direction:column;align-items:flex-start}
+footer .big{font-size:clamp(19px,6vw,30px)}
+}
+
+/* ---- texto fijo y cuadro "Próximamente" ---- */
+.marquee{white-space:normal;text-align:center;padding:12px 16px}
+#marquee{animation:none}
+.hero>img.slide.soon{object-fit:contain;object-position:center!important}

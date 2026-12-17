@@ -8,11 +8,10 @@ const WIP = true;
 const WIP_IMGS = [
   "v1795432055/anatomia0005_trgpkg.jpg",
   "v1795432130/2render_lk09pe.png",
+  "v1795432283/DSC_0051_c0036d.jpg",
   "v1795432112/motociclisti_rgzd3l.png",
-  "v1795432056/letto_uhem8c.jpg",
   "v1795432101/raccoglitore_hmsiub.png",
-  "v1795432054/anatomia0002_voai03.jpg"
-  
+  "v1795432056/letto_uhem8c.jpg"
 ];
 
 const CLOUD_NAME = "dhryyhnig";
@@ -21,7 +20,7 @@ const SITE = {
   name: "Emanuele Ceccarelli",
   lives: "Vive y trabaja en Valencia",
   born: "N. 1997, Cesena, Italia",
-  heroCap: "PAM — CCCC Valencia",
+  heroCap: "PAM PAM — CCCC Valencia, ES",
   city: "Valencia",
   email: "emycecca59@gmail.com",
   instagram: "https://instagram.com/",
@@ -37,7 +36,7 @@ const SITE = {
     { year: "2020", title: "BAG 4th, incoming/outgoing students: HOME/PLACE international arts festival UGR", place: "Granada, ES" },
     { year: "2020", title: "Surprize 2", place: "Centro Arti Visive Pescheria, Pesaro, IT" }
   ],
-  news: "Exposición colectiva PAM — CCCC Valencia"
+  news: "PAM — Máster de Producción Artística de la UPV"
 };
 
 const WORKS = [
