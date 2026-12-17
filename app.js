@@ -128,3 +128,15 @@ renderFilters(); renderGrid();
 const h = location.hash.slice(1), k = list.findIndex(w => w.id === h);
 if (k > -1) open(k);
 }
+
+// ---- URL limpia: sin "index.html" ni "#contacto" / "#sobre" ----
+const clean = () => { if (location.protocol.startsWith("http"))
+  history.replaceState(null, "", location.pathname.replace(/index\.html$/, "") + location.search); };
+addEventListener("click", e => {
+  const a = e.target.closest('a[href$="#contacto"], a[href$="#sobre"]'); if (!a) return;
+  const el = document.getElementById(a.getAttribute("href").split("#")[1]); if (!el) return;
+  e.preventDefault(); el.scrollIntoView({ behavior: "smooth" }); clean();
+});
+if (["#contacto", "#sobre"].includes(location.hash)) {
+  document.getElementById(location.hash.slice(1))?.scrollIntoView(); clean();
+} else if (location.pathname.endsWith("index.html")) clean();
