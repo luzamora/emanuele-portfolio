@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emanuele Ceccarelli — Artista visual</title>
+<meta name="description" content="Portfolio de Emanuele Ceccarelli, artista visual en Valencia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav over">
+  <nav class="l"><a href="obra.html">Obra</a></nav>
+  <a href="index.html" class="logo">Emanuele Ceccarelli</a>
+  <nav class="r"><a href="index.html#sobre">Sobre mí</a><a href="#contacto">Contacto</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <img id="heroImg" alt="Vista de la exposición PAM, CCCC Valencia">
+    <div class="hero-in">
+      <div class="hero-name">
+        <h1>Emanuele Ceccarelli</h1>
+        <p id="heroInfo"></p>
+      </div>
+      <a class="hero-cta" href="obra.html">Obra →</a>
+    </div>
+    <span id="heroCap" class="vcap"></span>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
+
+  <section id="sobre" class="split about">
+    <div class="side">
+      <a class="ic" href="assets/CV-Emanuele-ES.pdf" download>↓ Descargar CV</a>
+      <button class="ic" id="share">⤴ Compartir</button>
+    </div>
+    <div class="main">
+      <p id="lead" class="lead"></p>
+      <button class="ic" id="more">→ Leer biografía completa</button>
+      <div id="full" hidden>
+        <div id="aboutRest" class="bio"></div>
+        <h3>Exposiciones</h3>
+        <ul id="exh" class="exh"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="split featured">
+    <div class="side"><h2>Obra</h2><a class="ic" href="obra.html">▦ Ver todo</a></div>
+    <div id="featured" class="fgrid"></div>
+  </section>
+</main>
+<footer id="contacto">
+  <a id="mail" class="big"></a>
+  <a id="ig" target="_blank" rel="noopener">Instagram ↗</a>
+</footer>
+<script src="works.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
