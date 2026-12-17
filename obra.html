@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obra — Emanuele Ceccarelli</title>
+<meta name="description" content="Portfolio de Emanuele Ceccarelli, artista visual en Valencia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav ">
+  <nav class="l"><a href="obra.html" class="on">Obra</a></nav>
+  <a href="index.html" class="logo">Emanuele Ceccarelli</a>
+  <nav class="r"><a href="index.html#sobre">Sobre mí</a><a href="#contacto">Contacto</a></nav>
+</header>
+<main>
+  <section id="obra" class="work">
+    <div class="work-head">
+      <h2>Obra</h2>
+      <div class="mode" role="tablist">
+        <button data-mode="technique" class="on">Técnica</button>
+        <button data-mode="project">Proyecto</button>
+      </div>
+    </div>
+    <div id="filters" class="filters"></div>
+    <div id="grid" class="grid"></div>
+  </section>
+</main>
+<footer id="contacto">
+  <a id="mail" class="big"></a>
+  <a id="ig" target="_blank" rel="noopener">Instagram ↗</a>
+</footer>
+<div id="lb" class="lb" hidden>
+  <button class="x" aria-label="Cerrar">✕</button>
+  <button class="nav-b prev" aria-label="Anterior">←</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="nav-b next" aria-label="Siguiente">→</button>
+</div>
+<script src="works.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
